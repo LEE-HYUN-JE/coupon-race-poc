@@ -1,0 +1,6 @@
+rootProject.name = 'coupon-race-poc'
+
+include 'coupon-common'
+include 'admin-coupon-service'
+include 'coupon-service'
+include 'coupon-consumer'
